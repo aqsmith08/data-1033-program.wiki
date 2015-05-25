@@ -1,5 +1,5 @@
 # Worth Producing? Consideration of Products
-* Static Report (with graphs and text) that summarizes 1033 Program on Congressional basis
+* Static, printable Report (with graphs and text) that summarizes 1033 Program on Congressional basis
 * Dynamic Report (Shiny? Plotly?) that does same
 * Geomapping (various)
 
