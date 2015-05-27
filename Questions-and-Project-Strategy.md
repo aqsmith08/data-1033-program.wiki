@@ -1,5 +1,3 @@
-
-
 # Worth Answering? Questions I'd like to answer
 
 ## States
