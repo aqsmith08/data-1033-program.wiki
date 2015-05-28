@@ -1,6 +1,6 @@
 Description: Log of Christopher's Activity
 
-# Task: Download three batches of geo info; deal with the NAs; merge into original dataset
+## Task: Download three batches of geo info; deal with the NAs; merge into original dataset
 
 ### May 28
 * Downloading third batch, but this time with 'output = "more"'
